@@ -14,7 +14,7 @@ Clone/duplicate 1 or multiple selected (green) channels in FL Studio's Channel R
 - **`Ctrl + D` (Bulk Clone):** Duplicate all selected (green) channels at once (triggers `Alt + C`).
 - **`Ctrl + C` → `Ctrl + V` (Copy/Paste Plugin):** Copy/clone selected channel(s) with `Ctrl + C` then `Ctrl + V` (configurable in `config.json`).
 - **Zero External Dependencies:** Pure PowerShell + Win32 keyboard hook (works out of the box on Windows 10/11).
-- **FL Studio Only:** Only active when an FL Studio (`FL64` / `FL`) window is focused.
+- **Channel Rack Focused Only:** Only active when FL Studio's Channel Rack is focused — Piano Roll, Playlist, Mixer, and text/rename inputs are unaffected.
 - **System Tray Icon:** Pause/Resume, edit `config.json`, reload config, or exit in one click.
 
 ## Usage
